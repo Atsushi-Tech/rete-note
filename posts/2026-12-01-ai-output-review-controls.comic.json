@@ -1,0 +1,77 @@
+{
+  "title": "確認したつもり？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "bucho",
+          "position": "left",
+          "expression": "smile",
+          "prop": "document",
+          "says": "AIの文面は\n必ず人が確認\nしているよ"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "normal",
+          "prop": null,
+          "says": "確認に何分\nかけますか？"
+        },
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "え…開いて\n承認かな"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "laptop",
+          "says": "承認ログは\nほぼ即時です"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "見てないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "押した記録より\n見た証拠を\n確かめます"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    }
+  ]
+}
