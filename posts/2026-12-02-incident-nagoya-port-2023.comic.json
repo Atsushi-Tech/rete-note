@@ -1,0 +1,70 @@
+{
+  "title": "入口の管理",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "memo",
+          "says": "保守用VPNの\n設定を見せて"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": "laptop",
+          "says": "緊急用なので\n制限は無しです"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "パッチ適用や\nログ取得は？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "VPN機器の分は\nまだ未対応です"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "入口のログが\n無いと原因が\n追えないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "入口の管理と\n復旧手順まで\n平時に確認です"
+        }
+      ]
+    }
+  ]
+}
