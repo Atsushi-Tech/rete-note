@@ -1,0 +1,70 @@
+{
+  "title": "委託先のIDは大丈夫？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "worried",
+          "prop": "document",
+          "says": "委託先の保守IDは\n共用らしいです"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "ログは誰が\n見ているの？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": "laptop",
+          "says": "ログは取ってます\n見てはいません"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "取るだけでは\n点検と言えないわ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "neko",
+          "position": "left",
+          "expression": "surprised",
+          "prop": null,
+          "says": "USBも挿せるにゃ"
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "serious",
+          "prop": "lock",
+          "says": "端末側の制限も\n確認します"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "共用IDとログ点検、\n持ち出し経路を\n実際に見て確認！"
+        }
+      ]
+    }
+  ]
+}
