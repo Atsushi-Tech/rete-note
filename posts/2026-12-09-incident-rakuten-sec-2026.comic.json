@@ -1,0 +1,70 @@
+{
+  "title": "うちの会社は大丈夫？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "worried",
+          "prop": "document",
+          "says": "他社の漏えい事案、\nうちは大丈夫？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "normal",
+          "prop": null,
+          "says": "テスト環境に\n本番データは？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "検証で使う\nことがあります"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "neko",
+          "position": "left",
+          "expression": "surprised",
+          "prop": null,
+          "says": "例外の申請は\n出てるかにゃ？"
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "台帳と照合して\n確かめます"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "本番データは例外承認、\nSTGも本番並みに守る。\nそれを証跡で確かめます"
+        }
+      ]
+    }
+  ]
+}
