@@ -266,5 +266,16 @@
     "slug": "remote-work-security",
     "category": "情報セキュリティ",
     "topic": "テレワーク環境の情報セキュリティ監査：端末管理と持ち出しルール"
+  },
+  {
+    "slug": "incident-rakuten-sec-2026",
+    "category": "情報セキュリティ",
+    "type": "incident",
+    "topic": "楽天証券のステージング環境からの顧客情報漏えい（2026年）：マスキングしていない本番データとWAFの設定漏れを、内部監査の視点で読む",
+    "sources": [
+      "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
+      "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026120401.pdf"
+    ],
+    "search_hint": "楽天証券 お客様情報漏えい 第1報 2026年11月17日 第2報 11月24日 第3報 12月4日 rakuten-sec.co.jp。調査は継続中なので「第3報（2026年12月4日）時点の公表内容」であることを本文で明記する。同時期の別事案（委託先経由の事案など）と混同しない"
   }
 ]
