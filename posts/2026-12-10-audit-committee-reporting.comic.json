@@ -1,0 +1,77 @@
+{
+  "title": "1枚目に結論を",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "worried",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "document",
+          "says": "報告資料、指摘を\n全部載せました！\n40件です！"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "読む人は何を\n決めるかしら？"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "結論が\n見えないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "重大な3件に\n絞りましょう"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "残りは別紙に\nします！"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "結論と判断事項は\n1枚目に！"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": "詳細は別紙にゃ"
+        }
+      ]
+    }
+  ]
+}
