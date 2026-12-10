@@ -1,0 +1,70 @@
+{
+  "title": "文言だけの変更？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "laptop",
+          "says": "文言を直した\nだけですよ"
+        },
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": "memo",
+          "says": "それ、変更\n申請したの？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": "ai_chat",
+          "says": "先月と回答が\n違うと苦情が"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "どの版に変わ\nったか分かる？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "モデルの更新も\n同じ扱いよ"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "文章も設定も\n変更にゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "プロンプトも\nモデルも変更。\n版・テスト・承認！"
+        }
+      ]
+    }
+  ]
+}
