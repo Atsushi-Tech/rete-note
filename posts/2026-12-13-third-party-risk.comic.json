@@ -1,0 +1,70 @@
+{
+  "title": "委託先は選んで終わり？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "left",
+          "expression": "happy",
+          "prop": "document",
+          "says": "委託先は3年前に\n評価済みです"
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "契約書に監査権\nはありますか？"
+        },
+        {
+          "id": "it",
+          "position": "left",
+          "expression": "sweat",
+          "prop": null,
+          "says": "えっと…\n確認します"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "neko",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "選んだ後が\n本番にゃ"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": "最近のIDも\n見ましたか？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "選定・契約・監視を\n一続きで確かめて\n初めて統制です"
+        }
+      ]
+    }
+  ]
+}
