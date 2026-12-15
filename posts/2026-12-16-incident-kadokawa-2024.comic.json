@@ -1,0 +1,77 @@
+{
+  "title": "盗まれても広がらない",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": "laptop",
+          "says": "社員のIDが\n盗まれたら、\nどうなるかな？"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "盗まれた後に\n行ける先は？"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "入れる範囲が\n肝にゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "smile",
+          "prop": "lock",
+          "says": "認証は入れた\nから安心だ"
+        },
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "例外の口座と\n管理権限も！"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "破られても\n広がらない？"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "それを\n確かめるにゃ"
+        }
+      ]
+    }
+  ]
+}
