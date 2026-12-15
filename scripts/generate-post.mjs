@@ -104,6 +104,70 @@ description: 検索結果に表示される要約（100〜120字）${next ? '' :
 記事の最後に <!--COMIC--> の行を置き、その後に4コマの台本を JSON だけで書いてください（コードブロックで囲まない）。`;
 
 // ---------- 生成 ----------
+// 長い記事は書き終わるまで5分以上かかり、Node の fetch が応答待ちでタイムアウトする。
+// そのためストリーミング（stream: true）で受け取り、届いた分から組み立てて、
+// 通常の応答と同じ形（content / stop_reason）のオブジェクトにして返す。
+async function streamMessage(key, body) {
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+    body: JSON.stringify({ ...body, stream: true }),
+  });
+  if (!res.ok) {
+    const errText = await res.text();
+    let err;
+    try { err = JSON.parse(errText); } catch { err = errText; }
+    fail(`Claude API がエラーを返しました（${res.status}）: ${JSON.stringify(err?.error || err)}`);
+  }
+  const message = { content: [], stop_reason: null };
+  const partialJson = {};
+  const handle = (ev) => {
+    switch (ev.type) {
+      case 'message_start':
+        Object.assign(message, ev.message, { content: [] });
+        break;
+      case 'content_block_start':
+        message.content[ev.index] = { ...ev.content_block };
+        break;
+      case 'content_block_delta': {
+        const b = message.content[ev.index];
+        const d = ev.delta;
+        if (d.type === 'text_delta') b.text = (b.text || '') + d.text;
+        else if (d.type === 'input_json_delta') partialJson[ev.index] = (partialJson[ev.index] || '') + d.partial_json;
+        else if (d.type === 'citations_delta') (b.citations ||= []).push(d.citation);
+        else if (d.type === 'thinking_delta') b.thinking = (b.thinking || '') + d.thinking;
+        else if (d.type === 'signature_delta') b.signature = d.signature;
+        break;
+      }
+      case 'content_block_stop':
+        if (partialJson[ev.index] !== undefined) {
+          try { message.content[ev.index].input = JSON.parse(partialJson[ev.index] || '{}'); } catch { /* 入力が壊れていてもそのまま */ }
+        }
+        break;
+      case 'message_delta':
+        Object.assign(message, ev.delta);
+        break;
+      case 'error':
+        fail(`Claude API が途中でエラーを返しました: ${JSON.stringify(ev.error)}`);
+    }
+  };
+  const decoder = new TextDecoder();
+  let buf = '';
+  for await (const chunk of res.body) {
+    buf += decoder.decode(chunk, { stream: true });
+    let sep;
+    while ((sep = buf.indexOf('\n\n')) >= 0) {
+      const raw = buf.slice(0, sep);
+      buf = buf.slice(sep + 2);
+      const data = raw.split('\n').filter((l) => l.startsWith('data:')).map((l) => l.slice(5).trimStart()).join('\n');
+      if (data) handle(JSON.parse(data));
+    }
+  }
+  if (!message.stop_reason) fail('Claude API の応答が途中で途切れました。もう一度実行してください');
+  message.content = message.content.filter(Boolean);
+  return message;
+}
+
 async function callClaude() {
   if (mock) {
     const body = '導入文です。\n\n' + Array.from({ length: 5 }, (_, i) =>
@@ -125,13 +189,7 @@ async function callClaude() {
   let json;
   // Web検索を使うときは、サーバー側の処理が途中で一時停止（pause_turn）することがあるので続きを依頼する
   for (let round = 0; round < 6; round++) {
-    const res = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 16000, messages, ...(tools ? { tools } : {}) }),
-    });
-    json = await res.json();
-    if (!res.ok) fail(`Claude API がエラーを返しました（${res.status}）: ${JSON.stringify(json.error || json)}`);
+    json = await streamMessage(key, { model: MODEL, max_tokens: 16000, messages, ...(tools ? { tools } : {}) });
     if (json.stop_reason !== 'pause_turn') break;
     messages.push({ role: 'assistant', content: json.content });
   }
