@@ -1,0 +1,70 @@
+{
+  "title": "AIに丸ごと貼る前に",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "ai_chat",
+          "says": "契約書を丸ごと\nAIに貼ったよ"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "worried",
+          "prop": null,
+          "says": "それ、入力して\n大丈夫かな？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "まず秘密保持と\n学習設定の確認"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "あ、設定は\n見てません…"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "memo",
+          "says": "「問題なし」も\n一部は人が読む"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "serious",
+          "prop": null,
+          "says": "見落としは\n見えにくいにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "AIは候補を出す役\n結論は人が出し\n根拠を残そう"
+        }
+      ]
+    }
+  ]
+}
