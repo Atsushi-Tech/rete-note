@@ -1,0 +1,77 @@
+{
+  "title": "全件チェックの始め方",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "left",
+          "expression": "happy",
+          "prop": "document",
+          "says": "サンプル30件は\n問題なしでした"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": "残りの全件は\n大丈夫かな…"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "smile",
+          "prop": "laptop",
+          "says": "支払データを\n全件出せます"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "条件を決めて\n当ててみよう"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "left",
+          "expression": "surprised",
+          "prop": "chart_up",
+          "says": "重複らしき\n支払が出た！"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "serious",
+          "prop": null,
+          "says": "誤検知かも。\n理由を確認"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "データは全件\n判断は人が"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": "条件が大事にゃ"
+        }
+      ]
+    }
+  ]
+}
