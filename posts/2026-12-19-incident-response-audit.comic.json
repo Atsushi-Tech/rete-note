@@ -1,0 +1,77 @@
+{
+  "title": "手順書は使えてこそ",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "document",
+          "says": "手順書は\n共有フォルダに\nありますよ！"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "memo",
+          "says": "連絡先は\n最新ですか？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "あ…退職した\n人の番号が"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": "phone",
+          "says": "夜中に電話が\n通じないと…"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "訓練で気づく\nはずにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "あるだけでなく\n使えるか確認"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "訓練が証拠にゃ"
+        }
+      ]
+    }
+  ]
+}
