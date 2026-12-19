@@ -1,0 +1,70 @@
+{
+  "title": "「学習されない」の確かめ方",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "ai_chat",
+          "says": "議事録をAIに\n入れちゃった"
+        },
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": null,
+          "says": "その契約、\n確認した？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "学習に使われる\nか調べました"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": "規約を読んだ\nだけ？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "laptop",
+          "says": "管理画面の\n設定も見ます"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "規約と設定は\n別物だにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "入力・学習・保存を\n契約と設定の\n両方で確認"
+        }
+      ]
+    }
+  ]
+}
