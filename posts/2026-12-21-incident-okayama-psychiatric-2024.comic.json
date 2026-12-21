@@ -1,0 +1,77 @@
+{
+  "title": "閉域網でも油断禁物",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "うちは閉域網だ\nから安全だよ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "保守用の\nVPNは？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": "memo",
+          "says": "あっ…\n台帳にないです"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "バックアップは\n復元できた？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "同じサーバー\nに置いてます"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "穴と復元を\n確かめよう"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "閉域網でも\n油断禁物にゃ"
+        }
+      ]
+    }
+  ]
+}
