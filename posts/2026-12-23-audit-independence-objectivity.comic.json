@@ -1,0 +1,70 @@
+{
+  "title": "兼務と自己採点",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "left",
+          "expression": "happy",
+          "prop": "document",
+          "says": "兼務で監査員に\nなりました！\n自部署から見ます"
+        },
+        {
+          "id": "reten",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "設計も監査も\n任せたぞ"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "作った本人が\n評価は難しい"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "担当を分けて\n記録も残そう"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "自己採点は\nだめにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "助言はしても\n決めるのは経営。\n評価は別の人で"
+        }
+      ]
+    }
+  ]
+}
