@@ -1,0 +1,77 @@
+{
+  "title": "AIに任せる線引き",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "ai_chat",
+          "says": "報告書の下書き、\nAIが全部書いて\nくれました!"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "document",
+          "says": "この条文番号、\n原典と合ってる?"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "えっ…確認して\nません"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "作業は任せても\n判断は人の仕事"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "もっともらしい\n嘘もあるにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "作業はAIに、\n判断は人に。"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": "出力は必ず\n原典と照合!"
+        }
+      ]
+    }
+  ]
+}
