@@ -1,0 +1,70 @@
+{
+  "title": "MFAの例外を探せ",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "smile",
+          "prop": "laptop",
+          "says": "MFAは全社で\n導入済みです"
+        },
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": "なら安心だな"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "memo",
+          "says": "除外された\nアカウントは？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "あっ…サービス用が\n除外のままです"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "期限のない例外が\nありました"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "例外は穴に\nなるにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "導入率より\n例外の棚卸しを\n確認します"
+        }
+      ]
+    }
+  ]
+}
