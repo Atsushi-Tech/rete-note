@@ -1,0 +1,77 @@
+{
+  "title": "不正は状況を見る",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "うちに不正なんて\n起きませんよね？"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "どうしてそう\n思いますか？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "動機・機会・\n正当化が鍵です"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "normal",
+          "prop": null,
+          "says": "三つ揃うと\nあぶないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "smile",
+          "prop": "laptop",
+          "says": "機会は仕組みで\n減らせます"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "normal",
+          "prop": null,
+          "says": "権限と承認を\n見ましょう"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "人ではなく\n状況を見る"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": "機会を減らすにゃ"
+        }
+      ]
+    }
+  ]
+}
