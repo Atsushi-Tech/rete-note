@@ -1,0 +1,70 @@
+{
+  "title": "○の根拠はどこ？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": null,
+          "says": ""
+        },
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "smile",
+          "prop": "document",
+          "says": "全項目〇です。\n合格ですね"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "退職者の権限\n削除の記録は？"
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "serious",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "surprised",
+          "prop": "memo",
+          "says": ""
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "〇の根拠が\n空欄にゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "規程の有無より\n運用の証拠を\n見にいこう"
+        }
+      ]
+    }
+  ]
+}
