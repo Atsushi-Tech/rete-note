@@ -1,0 +1,70 @@
+{
+  "title": "件数だけで足りる？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "laptop",
+          "says": "移行完了です！\n件数は一致!"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "normal",
+          "prop": null,
+          "says": "金額の合計と\n承認記録は?"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": "document",
+          "says": "合計は未確認で\n承認も口頭で…"
+        },
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "serious",
+          "prop": null,
+          "says": "差異が出たら\n誰が承認?"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": "件数だけだと\n見逃すにゃ"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "金額の合計も\n突合しよう"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "件数・金額の\n照合結果と\n承認を残そう"
+        }
+      ]
+    }
+  ]
+}
