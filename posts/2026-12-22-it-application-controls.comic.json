@@ -1,0 +1,70 @@
+{
+  "title": "サンプル1件の条件",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "bucho",
+          "position": "right",
+          "expression": "happy",
+          "prop": null,
+          "says": "自動統制は\n1件でいいんだろ？"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "条件つきです\nITGCが前提"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "thinking",
+          "prop": null,
+          "says": "変更管理が\n要るんですね"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "先月ロジックを\n直しました…"
+        },
+        {
+          "id": "neko",
+          "position": "left",
+          "expression": "surprised",
+          "prop": null,
+          "says": "先に言うにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "1件で足りるのは\n変更が管理されて\nいるときだけ"
+        }
+      ]
+    }
+  ]
+}
