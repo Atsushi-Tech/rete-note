@@ -1,0 +1,70 @@
+{
+  "title": "その調書、再現できる？",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "document",
+          "says": "調書できました！\n問題なしです！"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": null,
+          "says": "根拠は\nどこかな？"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "laptop",
+          "says": "このスクショ、\nいつの画面？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "えっと…\n覚えてません"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "memo",
+          "says": "第三者が読んで\n同じ結論になる？"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "手順が\n追えないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "happy",
+          "prop": "red_tick",
+          "says": "出所・日付・手順を\n残せば、誰が読んでも\n同じ結論になります"
+        }
+      ]
+    }
+  ]
+}
