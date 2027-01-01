@@ -1,0 +1,70 @@
+{
+  "title": "ルールにも持ち主を",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "left",
+          "expression": "worried",
+          "prop": "document",
+          "says": "ルールが増えて\n誰も全容が…"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "sweat",
+          "prop": null,
+          "says": "一時許可が\n残ってます"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": "memo",
+          "says": "この許可、\n期限は？"
+        },
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "shocked",
+          "prop": null,
+          "says": "申請番号も\n分かりません"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "document",
+          "says": "持ち主と理由を\n台帳で確認"
+        },
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "any許可は\n危ないにゃ"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "red_tick",
+          "says": "ルールにも\n持ち主と期限を。\n定期棚卸しを"
+        }
+      ]
+    }
+  ]
+}
