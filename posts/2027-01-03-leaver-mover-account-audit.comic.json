@@ -1,0 +1,77 @@
+{
+  "title": "退職者IDは残ってない?",
+  "panels": [
+    {
+      "characters": [
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "worried",
+          "prop": null,
+          "says": "退職者のIDは\nちゃんと消えてる?"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "smile",
+          "prop": "document",
+          "says": "名簿と突き合わせて\n確かめましょう"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "it",
+          "position": "right",
+          "expression": "happy",
+          "prop": "laptop",
+          "says": "退職者リストの\n全員、停止済みです"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "thinking",
+          "prop": null,
+          "says": "では逆方向も\n見てみますね"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "neko",
+          "position": "right",
+          "expression": "surprised",
+          "prop": null,
+          "says": "名簿にいない\nIDがあるにゃ"
+        },
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "surprised",
+          "prop": "laptop",
+          "says": "委託先の人の\nIDかも…"
+        }
+      ]
+    },
+    {
+      "characters": [
+        {
+          "id": "reten",
+          "position": "left",
+          "expression": "serious",
+          "prop": "red_tick",
+          "says": "人事名簿とIDを\n両方向で突合。\nそれが要点です"
+        },
+        {
+          "id": "moriya",
+          "position": "right",
+          "expression": "smile",
+          "prop": null,
+          "says": ""
+        }
+      ]
+    }
+  ]
+}
